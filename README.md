@@ -19,10 +19,10 @@ There's something satisfying about diagnosing a problem and working it down to t
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0d1117?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/yourname)
 
 ### 🔧 Tools & Tech
-**Systems:** `Linux` `Windows` `macOS` `Proxmox` `Docker`
-**Networking & Security:** `VLANs` `VyOS` `nftables` `WireGuard`
-**Storage & Monitoring:** `ZFS` `LVM` `Prometheus` `Grafana`
-**Scripting:** `Bash` `Python` `Node.js` `Git`
+**Systems:** `Linux` `Windows` `macOS` `Proxmox` `Docker` 
+**Networking & Security:** `VLANs` `VyOS` `nftables` `WireGuard` 
+**Storage & Monitoring:** `ZFS` `LVM` `Prometheus` `Grafana` 
+**Scripting:** `Bash` `Python` `Node.js` `Git` 
 
 ### 🏠 Homelab
 - **doof**: Proxmox server running VMs on ZFS/LVM storage, a VLAN-segmented network and Prometheus monitoring
