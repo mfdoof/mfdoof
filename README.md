@@ -47,14 +47,17 @@ There's something satisfying about diagnosing a problem and working it down to t
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 
-### Homelab
-- **doof**: Proxmox server running VMs on ZFS/LVM storage, a VLAN-segmented network and Prometheus monitoring
-- **Wardstone**: isolated security practice lab with a VyOS router, an nftables firewall and 3 client machines
-- **Network Health Monitor**: FastAPI + React app with a local LLM for network diagnostics
+### 🏠 Homelab
 
-### Currently Working On
-- [it-support-labs](https://github.com/mfdoof/it-support-labs)
-- [warden](https://github.com/mfdoof/warden)
+| Project | What it is | What I practiced |
+|---|---|---|
+| **doof** | Proxmox server hosting my VMs and services | ZFS/LVM storage, VLAN segmentation, Prometheus + Grafana monitoring |
+| **Wardstone** | Isolated security practice lab | Routing with VyOS, nftables firewall rules, attack/defense between 3 client machines |
+| **[Network Health Monitor](https://github.com/mfdoof/REPO)** | FastAPI + React app with a local LLM | Collecting network metrics and using an LLM to explain issues in plain language |
+
+### 🚧 Currently Working On
+- [`it-support-labs`](https://github.com/mfdoof/it-support-labs): [hands-on IT support scenarios, e.g. AD user management, ticket-style troubleshooting writeups]
+- [`warden`](https://github.com/mfdoof/warden): [one line on what it does and why you built it]
 
 
 
